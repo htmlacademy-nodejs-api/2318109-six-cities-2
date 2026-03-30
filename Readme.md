@@ -1,7 +1,7 @@
 # Личный проект «Шесть городов»
 
 * Студент: [Madina Shumakhova](https://up.htmlacademy.ru/nodejs-api-individual/2/user/2318109).
-* Наставник: `Неизвестно`.
+* Наставник: [Evgeny Naumov] (https://htmlacademy.ru/profile/naumov_evg).
 
 ---
 
